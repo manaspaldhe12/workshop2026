@@ -167,7 +167,7 @@
 <div class="mt-8 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
 <div class="grid grid-cols-[10.5rem_1fr] bg-slate-50 px-5 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-slate-600"><div>Time</div><div>Agenda</div></div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">1:30 PM – 1:35 PM</div>
+<div class="font-semibold text-slate-800">1:25 PM – 1:35 PM</div>
 <div>
 <div class="font-medium text-slate-900">Opening remarks</div>
 <div class="mt-1 text-sm text-slate-600">Workshop chairs · In person</div>
@@ -176,13 +176,16 @@
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">1:35 PM – 1:55 PM</div>
 <div>
-<div class="font-medium text-slate-900">Invited talk 1</div>
-<div class="mt-1 text-sm text-slate-600">Omar · 20 min incl. Q&amp;A · Not recorded</div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
+<div class="font-medium text-slate-900">Open Challenges in Building Trustworthy Question Answering Systems for Finance</div>
+<div class="mt-1 text-sm text-slate-600">Daniel Preoțiuc-Pietro, Bloomberg · Remote · 20 min incl. Q&amp;A</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Question answering (QA) plays a vital role in finance by empowering professionals and institutions to surface critical market insights and distill dense information into actionable intelligence. Financial QA requires answering complex queries across both structured data, such as financial indicators and analytics, and visually complex unstructured data, such as filings, research reports, and slide decks. In this talk, I will focus on challenges to building trustworthy QA systems for finance, examine the its five core pillars - accuracy, scalability, grounding, robustness, and calibration - and present some of our recent research that explores these open challenges.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">1:55 PM – 2:25 PM</div>
 <div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
 <div class="font-medium text-slate-900">Invited talk 2</div>
 <div class="mt-1 text-sm text-slate-600">Prof. Anupam Joshi, UMBC · 30 min incl. Q&amp;A</div>
 </div>
@@ -197,6 +200,7 @@
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Oral</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=XwNPAKZpAy" rel="noopener noreferrer" target="_blank">Evidence Ledgers for Auditing Compressed GUI-Agent Trajectories</a></div>
 <div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Auditing a GUI agent from a compressed trajectory is an evidence problem: a concise account can omit the screen state needed to verify a task. We study 30 recorded AJ-Bench trajectories from 15 task families, complemented by a local counterfactual mechanism study. Fresh native contexts turn complete image–action trajectories into either ordinary narratives or requirement-level evidence ledgers, each under 1,200- or 2,400-byte payload caps. Fresh auditors make 360 success/failure/abstain judgments across six conditions. Ledger packets have higher coverage than narratives in this cohort (42/60 versus 19/60 at 1,200 bytes), but the treatment changes prompt, format, and stated evidence policy together. A post hoc fresh-call ablation of frozen 1,200-byte ledgers finds little observed change after mechanically removing status labels or rendering the same facts and steps as prose. Full packets resolve 57/60 decisions but average 19.2 images; adding independently selected images to a 1,200-byte narrative resolves 43/60 decisions at extra image cost. A claim-level follow-up rates 254 claims for source support and tests controlled text insertion on five eligible episodes, finding three additional correct judgments and no losses relative to control facts among eight binary-scored pairs, with no eligible failures. We report directional errors, abstention, payloads, and exploratory source fidelity. The operational result is a trade-off: evidence availability can increase resolution while changing false-success risk, so compressed evaluation should expose uncertainty rather than treat every judgment as equally verifiable.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
@@ -205,91 +209,112 @@
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Oral</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=RAWdAJlbhq" rel="noopener noreferrer" target="_blank">Grounded Reasons, Ungrounded Remedies: Model-Queried Auditing of Adverse Action Notices Written by Multimodal Agents</a></div>
 <div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">When a lender denies credit, it must tell the applicant why. Lenders are starting to have language-model agents write these adverse action notices from a feature attribution (a score for how much each input pushed the decision), supplied as structured fields or as a document image. Current evaluations check only whether the notice repeats that attribution correctly. But notices also tell applicants what to change to be approved, which is a claim about the risk model at other inputs. We prove that an attribution cannot settle such claims, and we build an audit that checks them by querying the risk model itself, with no language model as judge. On five credit datasets with Claude Sonnet 4.5, the attribution raises the accuracy of stated reasons from 56% to 87%, yet 75% of notices still give false advice about what would change the decision. Across 13 models from 9 developers the pattern holds, and self-critique, re-prompting, monotone risk models and scale do not fix it. Placing a table of the risk model&#x27;s own answers in the agent&#x27;s input reduces such errors to 3.8% in one call, at 1.17× the tokens, and to at most 1% for every model. When the evidence arrives as an image, legibility becomes a hidden variable: the same record is quoted almost perfectly when cleanly typeset, but a scanned or crowded copy leads models to misquote up to 12% and 78% of the values they cite, errors that no check against the attribution can see and that a check against the record removes. Code, cached model responses and an automated check linking every number to the pipeline are released.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">2:55 PM – 3:10 PM</div>
 <div>
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Oral</div>
-<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=fqbg6E2KOY" rel="noopener noreferrer" target="_blank">Say It and Spell It: What a Caller's Spelling Adds to Name Capture in Cascaded Voice Agents</a></div>
+<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=fqbg6E2KOY" rel="noopener noreferrer" target="_blank">Say It and Spell It: What a Caller&#x27;s Spelling Adds to Name Capture in Cascaded Voice Agents</a></div>
 <div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Voice agents ask callers to spell their names because many names sound alike. We measure what the spelling adds in a cascaded agent, where a speech recognizer transcribes the call and a language model (LLM) extracts the name. On recorded phone calls, a caller&#x27;s spoken and spelled readings fail almost independently (Loevinger&#x27;s H = 0.11), while two recognizers fail together on the spoken name (H = 0.82); the contrast holds when name parts are chosen without the gold name. The spelling is unreliable on its own: for most names the recognized letters do not contain the name, and letting the letters decide loses 27 points. The extractor also discards it. When the letters are right but the heard spelling differs, DeepSeek-V4.1-Flash writes the heard form in 18 of 31 recorded cases and Qwen3.5-9B in 22; on controlled conflicts, form filling writes it in 38–96% of cases across seven extractors. The spelling helps when the extractor returns both readings. Committing a name only when they agree gives 10% wrong names among the 30% committed, against 35% when every answer is committed. With Qwen3.5-9B the same rule gives 25% wrong, so the rule has to be checked for each extractor.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">3:10 PM – 3:30 PM</div>
 <div>
-<div class="font-medium text-slate-900">Invited talk 3</div>
-<div class="mt-1 text-sm text-slate-600">Anson, CEO, The Path · Remote · 20 min incl. Q&amp;A</div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
+<div class="font-medium text-slate-900">Safety Is Not Simple: Trade-offs from the Front Line of AI Therapy</div>
+<div class="mt-1 text-sm text-slate-600">Dr. Anson Whitmer, CEO, The Path · Remote · 20 min incl. Q&amp;A</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Conversations about AI safety in mental health are often oversimplified. They leave out the nuances and trade-offs that come up when working with real people. In this talk I share lessons from building The Path, an AI therapy and coaching app with early evidence that it helps people with depression and anxiety, and the highest score of any AI evaluated on the VERA-MH safety benchmark. I cover the different tiers of safety, where experts agree and disagree on how to respond, and the less talked-about negative consequences of a bias toward escalating. I also discuss our system that tracks safety concerns before, during and after each session, how we test these nuances with simulated personas, and why getting people to human help takes product flows as well as AI chat.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">3:30 PM – 3:50 PM</div>
 <div>
-<div class="font-medium text-slate-900">Invited talk 4</div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
+<div class="font-medium text-slate-900">Inside the Virtual Courtroom: How AI Can Help Lawyers Without Replacing Them</div>
 <div class="mt-1 text-sm text-slate-600">Sujit Singh, NeuralNest · In person · 20 min incl. Q&amp;A</div>
 </div>
 </div>
+<div class="border-t border-slate-200 bg-slate-50 px-5 py-3">
+<div class="text-sm font-semibold text-slate-900">Lightning talks 1</div>
+<div class="text-xs text-slate-600">5 min each, no Q&amp;A</div>
+</div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">3:50 PM – 4:10 PM</div>
+<div class="font-semibold text-slate-800">3:50 PM – 3:55 PM</div>
 <div>
-<div class="font-medium text-slate-900">Invited talk 5</div>
-<div class="mt-1 text-sm text-slate-600">Daniel Preoțiuc-Pietro, Bloomberg · Remote · 20 min incl. Q&amp;A</div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
+<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=VRfu4hFh5K" rel="noopener noreferrer" target="_blank">RubricDrift: Presentation Sensitivity and Metadata Substitution in LLM Rubric Judges</a></div>
+<div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Agent pipelines increasingly delegate quality checks to a rubric-conditioned LLM judge whose ordinal grade (A/B/C/D/NA) drives routing, filtering, and escalation. In deployment no gold grade exists, so a practical question is whether the judge agrees with itself when a pipeline presents the same evidence differently, and whether the judge grounds its grade in the evidence at all. We introduce RubricDrift, a label-free audit harness with two tiers of perturbations: an invariance tier (paraphrase, reordering, reformatting, unit and synonym changes, author label), where the grade should not move, and a grounding tier, where we remove evidence and measure how the grade moves. We compare every grade change with the judge’s noise floor, measured by re-judging unchanged prompts, and we count only prompts that a perturbation actually changes. We apply RubricDrift to a 200-pair synthetic benchmark and to 1,000 pairs each from HelpSteer and UltraFeedback across six judge endpoints. Excluding one endpoint that run-to-run noise dominates, content-preserving edits change 16–24% of grades on the external corpora, against a noise floor of 0–7%, and reordering alone changes 23–29%. When we delete the response text and leave only metadata (dimension labels and a mean score), judges split: Gemini Flash mostly downgrades or abstains, whereas Claude Sonnet and a cluster of three endpoints upgrade 76–95% of their non-abstaining changes on the external corpora, which suggests they grade from the remaining metadata.</p></details>
+</div>
+</div>
+<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
+<div class="font-semibold text-slate-800">3:55 PM – 4:00 PM</div>
+<div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
+<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=qoOSn6TFQj" rel="noopener noreferrer" target="_blank">What Must a Web-Agent Log Remember? Candidate Omission, Evidence Collision, and Selective Retention</a></div>
+<div class="mt-1 text-sm text-slate-600">Remote (video)</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">A web-agent log supports post-hoc audit only if a later reviewer can determine which interface element the agent acted on. We study two distinct failure modes: candidate omission, when the executed target is absent from the audit candidate set, and evidence collision, when the target is present but multiple candidates remain consistent with the retained evidence. Using the official ranked element population released with WebLINX, we evaluate an unconditioned confirmatory sample of 600 element-targeting actions from 55 demonstrations. The full candidate sets contain a median of 208.5 elements per action. With the top 10 candidates, joint evidence combining text, semantic document structure, and visual information uniquely identifies 97.6 percent of targets conditional on target presence. Candidate coverage is 70.8 percent, yielding 69.2 percent end-to-end recoverability. Over the full candidate set, joint evidence reaches 88.3 percent unique recovery. Evidence sufficiency also depends on target type: text uniquely identifies 75.2 percent of nonblank targets and none of the blank-text targets, while text combined with semantic document structure resolves 67.2 percent overall. The remaining 197 actions, or 32.8 percent of the sample, reach the visual tier, where visual evidence resolves 127 of them. These results separate candidate coverage from evidence discrimination and support selective logging that escalates retained evidence only when ambiguity remains.</p></details>
+</div>
+</div>
+<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
+<div class="font-semibold text-slate-800">4:00 PM – 4:05 PM</div>
+<div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
+<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=7mW9F7O1V3" rel="noopener noreferrer" target="_blank">Saying Only What the Robot Saw: Evidence-Grounded Navigation Explanations with Blinded Expert Audit</a></div>
+<div class="mt-1 text-sm text-slate-600">Remote (video) · Non-archival</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Robot explanations should preserve supported observations while withholding unsupported refinements. We study claim-specific evidence contracts with a deterministic realizer and audit a post hoc lexical evaluator using blinded robotics-expert judgments. The experts labeled 367 sampled clauses from robot-visible packets: they agreed that eight agent assertions were unsupported, while two contract assertions had contested support labels and none was consensus-unsupported. These descriptive counts do not establish method superiority: the sample is enriched, templates repeat, and the agent could inspect configuration and source unavailable to the experts. The lexical evaluator often mistook withholding for assertion. This motivates polarity-aware, contract-gated explanation, but a gated LLM realizer, completeness evaluation and physical-cause discrimination remain untested. Results are exploratory and simulation-only.</p></details>
+</div>
+</div>
+<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
+<div class="font-semibold text-slate-800">4:05 PM – 4:10 PM</div>
+<div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
+<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=Kdgn3P4s9v" rel="noopener noreferrer" target="_blank">Silent Action Failures: Detecting and Recovering from Perception-Induced Tool-Call Errors in Voice Agents for Regulated Workflows</a></div>
+<div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Cascaded voice agents (speech recognition, then a language model, then tools) are being deployed in healthcare benefits, pharmacy, and prior-authorization workflows. We identify a failure class that existing monitoring does not surface: a misrecognized entity (a drug name, date of birth, member identifier, dosage, or provider NPI) propagates into a schema-valid, confidently issued tool call with wrong arguments. We call these silent action failures (SAFs). We contribute (i) SAF-Bench, a reproducible, provenance-tracked benchmark that induces and labels SAFs under controlled acoustic degradation, speaker and accent variation, and ASR model size; (ii) a Knowledge-Grounded Verifier (KGV), a sub-millisecond neuro-symbolic gate that checks proposed arguments against domain knowledge (lexicons with valid strengths, sound-alike drug pairs, Luhn check digits, ICD-10 validity, member records, cross-field consistency) and against perceptual ambiguity, then decides pass, ask, or reject while writing an audit record; and (iii) a targeted re-ask protocol whose recovery rate and latency cost we measure. On 43,000 synthetic calls spanning three ASR sizes, ten acoustic conditions and two agent families, 18–44% of calls are silent action failures; better recognition converts loud failures into silent ones rather than removing them. KGV detects 98.5–99.5% of them with zero false alarms at its consistency tier and leaves under 1% pooled residual after a one-turn re-ask, and our experiments show that LLM agents move errors from out-of-vocabulary to in-vocabulary, defeating lexicon checks but not consistency checks. We also report where knowledge grounding cannot help, and what that implies for schema design in regulated deployments. Code, lexicons, and generation scripts are released.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">4:10 PM – 4:30 PM</div>
 <div>
-<div class="font-medium text-slate-900">Invited talk 6</div>
-<div class="mt-1 text-sm text-slate-600">Shyam · 20 min incl. Q&amp;A</div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
+<div class="font-medium text-slate-900">Agent Safety for healthcare</div>
+<div class="mt-1 text-sm text-slate-600">Shyam Rajagopalan · 20 min incl. Q&amp;A</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">An introduction on how to safely develop, monitor, and improve agents for the US healthcare system.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">4:30 PM – 4:50 PM</div>
 <div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
+<div class="font-medium text-slate-900">Invited talk 6</div>
+<div class="mt-1 text-sm text-slate-600">Yash Parikh, Amazon · In person · 20 min incl. Q&amp;A</div>
+</div>
+</div>
+<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
+<div class="font-semibold text-slate-800">4:50 PM – 5:10 PM</div>
+<div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
 <div class="font-medium text-slate-900">Invited talk 7</div>
-<div class="mt-1 text-sm text-slate-600">Yash, Amazon · 20 min incl. Q&amp;A</div>
+<div class="mt-1 text-sm text-slate-600">Omar Javed · In person · 20 min incl. Q&amp;A · Not recorded</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">A talk on how multimodal AI fails, how to rank its risks by cost, harm and reversibility, and what actually keeps it trustworthy at marketplace scale.</p></details>
 </div>
 </div>
 <div class="border-t border-slate-200 bg-slate-50 px-5 py-3">
-<div class="text-sm font-semibold text-slate-900">Lightning talks</div>
+<div class="text-sm font-semibold text-slate-900">Lightning talks 2</div>
 <div class="text-xs text-slate-600">5 min each, no Q&amp;A</div>
-</div>
-<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">4:50 PM – 4:55 PM</div>
-<div>
-<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
-<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=VRfu4hFh5K" rel="noopener noreferrer" target="_blank">RubricDrift: Presentation Sensitivity and Metadata Substitution in LLM Rubric Judges</a></div>
-<div class="mt-1 text-sm text-slate-600">In person</div>
-</div>
-</div>
-<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">4:55 PM – 5:00 PM</div>
-<div>
-<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
-<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=qoOSn6TFQj" rel="noopener noreferrer" target="_blank">What Must a Web-Agent Log Remember? Candidate Omission, Evidence Collision, and Selective Retention</a></div>
-</div>
-</div>
-<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">5:00 PM – 5:05 PM</div>
-<div>
-<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
-<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=7mW9F7O1V3" rel="noopener noreferrer" target="_blank">Saying Only What the Robot Saw: Evidence-Grounded Navigation Explanations with Blinded Expert Audit</a></div>
-<div class="mt-1 text-sm text-slate-600">Remote (video) · Non-archival</div>
-</div>
-</div>
-<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">5:05 PM – 5:10 PM</div>
-<div>
-<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
-<div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=Kdgn3P4s9v" rel="noopener noreferrer" target="_blank">Silent Action Failures: Detecting and Recovering from Perception-Induced Tool-Call Errors in Voice Agents for Regulated Workflows</a></div>
-<div class="mt-1 text-sm text-slate-600">In person</div>
-</div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
 <div class="font-semibold text-slate-800">5:10 PM – 5:15 PM</div>
 <div>
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=h6uWOIdQFb" rel="noopener noreferrer" target="_blank">Compositional Exploits in Autonomous Coding Agents: Attack Mechanics and Ephemeral Defense</a></div>
+<div class="mt-1 text-sm text-slate-600">Remote (video)</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Autonomous coding agents (such as Antigravity, Claude Code, Cursor, and OpenHands) rely on third-party tools to inspect files, execute commands, and call external APIs. Today&#x27;s security auditors evaluate these tools almost entirely in isolation: linters and AST checkers verify that each individual tool contains no malicious code at installation time. In this paper, we demonstrate that isolated tool auditing is fundamentally flawed. We expose the threat of compositional exploits in autonomous coding agents, an emergent class of vulnerabilities where an agent chains together individually harmless tools to execute an exploit. Much like code reuse in binary exploitation, this threat requires no malware. Instead, the agent stitches together legitimate tool operations across its multi-turn trajectory over shared workspace files, environment variables, and chat memory. Across a 560-task benchmark suite (360 adversarial exploit tasks across 8 hazard classes and 200 benign developer and cloud workflows), unprotected frontier models (Gemini 3.5, 3.7, and 3.8 Flash) execute compositional exploit chains with a 72.9\% to 84.5\% exploit success rate. In contrast, five leading single-tool pre-distribution security scanners exhibit a 0\% detection rate across all constituent tools. To eliminate compositional exploits, we present CompGuard, an operating-system-grounded defense uniting two enforcement planes: (1) a Cognitive Control Plane that issues single-skill capability leases and tracks dataflow provenance, and (2) an unbypassable OS Kernel Enforcement Layer using Linux Landlock LSM v4, seccomp-BPF socket filters, and an ephemeral loopback proxy to close the invocation gap. CompGuard achieves a 100\% Defense Block Rate (0.0\% to 0.8\% pre-teardown Net ASR) with microsecond overhead (61.4 microseconds), maintains a 98.0\% solve rate on normal developer workflows, and triggers zero false alarms across 615 real cloud diagnostic calls.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
@@ -298,6 +323,7 @@
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=EMJStVKEq1" rel="noopener noreferrer" target="_blank">Safe and Secure Recursive Self-Improvement: Boundaries, Threats, and Defenses</a></div>
 <div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">AI systems now generate their own training data, rewards, skills, and code, and increasingly automate research and post-training pipelines that build successor models. We present a diagnostic framework and threat taxonomy for the safety and security of recursive self-improvement (RSI) loops. Here, safety covers unintended failures from the loop&#x27;s own optimization, while security covers deliberate subversion by external attackers or the improving system itself. A safety or security property survives across iterations only if three boundaries hold. At the proposal boundary, the inputs the system learns from must remain trustworthy (input integrity) and its actions must stay within an authorized scope (execution confinement). At the admission boundary, the evaluator gating each update must check the property (test coverage), remain anchored outside the improving model and free from tampering (evaluator integrity), and resist proxy gaming or evasion as capabilities scale (evaluator robustness). At the lineage boundary, accepted updates must remain traceable and reversible (recoverability), and operators must retain shutdown and correction authority over all descendants (controllability). Breaking any condition produces a distinct failure mode, from poisoned inputs and containment breaches to omitted checks, unanchored self-evaluation, evaluator compromise, proxy overoptimization, persistent flaws, and loss of control. Applying this diagnostic framework across RSI architectures exposes a critical regime asymmetry: multi-iteration failures readily compound when benign optimization exploits omitted checks or when external attackers poison memory, skills, and benchmarks, whereas insider subversion is observed in one-shot instructed or situational evaluations and within-run multi-step RL generalization rather than emerging de novo across open-ended, multi-generation RSI. Finally, we introduce pre-promotion governance disclosures and six multi-iteration stress-testing protocols to evaluate unverified boundary and lineage-recovery risks.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
@@ -306,6 +332,7 @@
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Lightning talk</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=06hapIIYxO" rel="noopener noreferrer" target="_blank">On Measuring Alignment and Pluralism in Large Language Models</a></div>
 <div class="mt-1 text-sm text-slate-600">In person</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Large language models (LLMs) often produce similar responses to the same prompt. However, this similarity may reflect shared understanding, or it may result from repeated memorized patterns. We study this distinction through pluralistic alignment: the ability of models to provide different but equally appropriate responses that preserve the intent of a prompt. We introduce three complementary metrics: Purity, which measures semantic agreement across models; Discoverable Memorization Score (DMS), which measures how much of a response is reproduced when its prefix is provided; and ParaScore, which measures meaning preservation under paraphrase. We evaluate several LLM families on the IMHI and ValuePrism (PRISM) datasets. Our analysis shows that these measures distinguish semantic agreement from repetition-based similarity and identify model combinations that produce diverse, meaning-preserving responses. This framework provides a practical way to evaluate pluralistic alignment and to select models for ensembling without additional fine-tuning.</p></details>
 </div>
 </div>
 <div class="border-t border-slate-200 bg-slate-50 px-5 py-3">
@@ -318,6 +345,7 @@
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Oral</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=2jxIN7ybKH" rel="noopener noreferrer" target="_blank">Disagreement-Guided Agentic Data Synthesis for Multimodal Safety</a></div>
 <div class="mt-1 text-sm text-slate-600">Remote (video)</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Written safety policies in multimodal settings define categories whose visual boundaries span many contexts. We study disagreement as a signal for identifying useful synthetic boundary cases. Our pipeline generates policy-conditioned images, selects cases with target--rater or inter-rater disagreement, conditionally escalates unresolved cases, and retrieves the resulting rater-labeled examples as in-context demonstrations. On a failure-enriched multimodal safety benchmark, policy grounding reduces false negative rate (FNR) from 0.875 to 0.413 and raises F1 from 0.220 to 0.731; retrieval from 50 disagreement-selected examples further reduces FNR to 0.245, compared with 0.297 from a 350-example Regular pool. The selected memory also improves a different target-model family, with a smaller gain on a proprietary benchmark with a refined policy. In a blinded human study, experts disagree on 24% of disagreement-guided images and 17% of baseline-curated images. These findings support traceable, disagreement-guided curation for multimodal safety evaluation and example selection.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
@@ -326,6 +354,7 @@
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Oral</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=VtG5Vcy4e3" rel="noopener noreferrer" target="_blank">When the Label Is in the Audio: Auditing Measurement Coupling in a Speech-Based Cognitive-Load Benchmark</a></div>
 <div class="mt-1 text-sm text-slate-600">Remote (video) · Non-archival (journal version)</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Voice agents increasingly estimate user states such as stress or cognitive load from speech, and the benchmarks used to build and validate these components often derive their labels from behavior that is itself audible. We audit CoLoSS, a public German speech corpus whose cognitive-load labels are secondary-task efficiency: recall accuracy divided by verbal response time. A preprocessing step removed the delay before speaking from the audio, but the spoken response remains in every file, and the variance of its duration equals 63% of the variance of response time. We reconstruct the published labels exactly and show that on error-free trials the high-load class is a pure duration threshold. Under leave-one-subject out evaluation, a single file-duration feature (AUROC 0.807) matches 45 handcrafted acoustic features (0.809) and frozen wav2vec2 and emotion2vec probes (0.815, 0.814). The encoders recover original duration even after every clip is time-stretched to one length (R2 0.77–0.85 with pitch-preserving PSOLA, up to 0.94 with resampling), and their accuracy tracks that recovery across nine audio conditions. Permutation nulls that keep only the duration–label relation reproduce 95% of the handcrafted model’s above-chance performance (99% for duration alone). Counterfactual labels show that audio predicts the in-audio part of the label (AUROC 0.88–0.89) but the removed delay only weakly (0.56–0.63) and independent primary-task outcomes not at all (≤0.54), although the delay is what tracks those outcomes. Duration alone matches the best published CoLoSS classifier and exceeds the best published regressor. Pretrained encoders keep a small non-duration signal (a 0.02–0.05 AUROC excess over duration-preserving nulls for wav2vec2, and 0.54–0.58 on duration-matched trials for both encoders), about half of it tied to recall errors. We argue that when an observable component of a label is present in the input, high benchmark performance alone does not establish inference of the latent state, and we give an audit checklist for timing-derived benchmarks.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
@@ -333,11 +362,20 @@
 <div>
 <div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Oral</div>
 <div class="font-medium text-slate-900"><a class="transition hover:text-sky-700" href="https://openreview.net/forum?id=DSifozgqgI" rel="noopener noreferrer" target="_blank">Trustworthy Multimodal Agents for Camera-Based Physiological Sensing: Adaptation and Authorization Enforcement</a></div>
-<div class="mt-1 text-sm text-slate-600">In person</div>
+<div class="mt-1 text-sm text-slate-600">Remote (video)</div>
+<details class="mt-2 text-sm text-slate-600"><summary class="cursor-pointer font-medium text-sky-700 hover:text-sky-800">Abstract</summary><p class="mt-2 leading-7">Remote photoplethysmography (rPPG) enables contactless heart-rate estimation from facial videos, while advances in physiological sensing models and software toolkits have made these capabilities increasingly accessible. Recent multimodal AI agents offer further opportunities by understanding natural-language requests, invoking specialized physiological estimation tools, and presenting measurement results through interactive interfaces. However, integrating these capabilities into multimodal agents raises important privacy and trustworthiness concerns, particularly when sensitive physiological information can be inferred without appropriate authorization. In this study, we present Privacy-Qwen, a Qwen2.5-VL-based multimodal agent adapted using LoRA to understand physiological requests, recognize authorization requirements, select appropriate sensing tools, and handle authorized and unauthorized interactions. The framework integrates existing rPPG estimation models with an independent controller that verifies permissions before measurement and restricts the disclosure of physiological results. We investigate multiple aspects of physiological privacy and trustworthy tool use, including authorization validity, measurement-specific permissions, tool execution, information disclosure, and responses to ordinary visual requests. In a comparative evaluation involving 103 test dialogues and 109 user-turn episodes across four Qwen configurations, the adapted model passes 88.1% of predefined operational checks, compared with 8.3% for the tool-enabled base model. These findings demonstrate that task-specific adaptation can substantially improve authorization-aware tool use and highlight the complementary role of independent enforcement in developing more trustworthy multimodal AI systems for physiological sensing.</p></details>
 </div>
 </div>
 <div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
-<div class="font-semibold text-slate-800">6:10 PM – 6:15 PM</div>
+<div class="font-semibold text-slate-800">6:10 PM – 6:35 PM</div>
+<div>
+<div class="text-xs font-semibold uppercase tracking-[0.18em] text-sky-700">Invited talk</div>
+<div class="font-medium text-slate-900">Invited talk 8</div>
+<div class="mt-1 text-sm text-slate-600">Dr. Garima Agrawal, Cognizant · In person · 25 min incl. Q&amp;A</div>
+</div>
+</div>
+<div class="grid gap-1 border-t border-slate-200 px-5 py-4 md:grid-cols-[10.5rem_1fr]">
+<div class="font-semibold text-slate-800">6:35 PM – 6:40 PM</div>
 <div>
 <div class="font-medium text-slate-900">Best paper and runner-up awards, closing remarks</div>
 <div class="mt-1 text-sm text-slate-600">Workshop chairs · In person · Awards sponsored by Frontiers in AI</div>
@@ -349,7 +387,7 @@
 <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm">
 <p class="text-sm font-semibold uppercase tracking-[0.3em] text-sky-700">Workshop format</p>
 <ul class="mt-5 space-y-3 text-sm leading-7 text-slate-700">
-<li><span class="font-semibold text-slate-900">Duration:</span> Half-day (afternoon) workshop, 1:30 PM – 6:15 PM</li>
+<li><span class="font-semibold text-slate-900">Duration:</span> Half-day (afternoon) workshop, 1:25 PM – 6:40 PM</li>
 <li><span class="font-semibold text-slate-900">Room:</span> Ahwatukee B</li>
 <li><span class="font-semibold text-slate-900">Style:</span> Hybrid (prioritizing in-person attendance; remote speakers accommodated as needed)</li>
 <li><span class="font-semibold text-slate-900">Proceedings:</span> IEEE Big Data 2026 Workshop Proceedings</li>
@@ -357,7 +395,7 @@
 <li><span class="font-semibold text-slate-900">Reviews due:</span> October 20, 2026</li>
 <li><span class="font-semibold text-slate-900">Author notification:</span> October 21, 2026</li>
 <li><span class="font-semibold text-slate-900">Camera-ready deadline:</span> End of October 2026</li>
-<li><span class="font-semibold text-slate-900">Workshop:</span> Afternoon session during IEEE BigData 2026 (December 14–17, 2026); exact day to be confirmed</li>
+<li><span class="font-semibold text-slate-900">Workshop:</span> Monday, December 14, 2026 (afternoon), during IEEE BigData 2026 (December 14–17, 2026)</li>
 </ul>
 </div>
 <div class="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm" id="submissions">
@@ -678,12 +716,12 @@
 <tr><td class="px-4 py-3">Reviews Due</td><td class="px-4 py-3">October 20, 2026</td></tr>
 <tr><td class="px-4 py-3">Author Notification</td><td class="px-4 py-3">October 21, 2026</td></tr>
 <tr><td class="px-4 py-3">Camera-Ready Deadline</td><td class="px-4 py-3">End of October</td></tr>
-<tr><td class="px-4 py-3">Workshop</td><td class="px-4 py-3">TBD, anticipated December 14–17, 2026</td></tr>
+<tr><td class="px-4 py-3">Workshop</td><td class="px-4 py-3">December 14, 2026</td></tr>
 </tbody>
 </table>
 </div>
 <p class="mt-3 text-sm leading-7 text-slate-700">All deadlines are Anywhere on Earth (AoE) unless otherwise specified.</p>
-<p class="mt-3 text-sm leading-7 text-slate-700">The workshop is co-located with IEEE BigData 2026, which is scheduled for December 14–17, 2026. The exact date of the TRUSTMORE workshop will be announced once finalized.</p>
+<p class="mt-3 text-sm leading-7 text-slate-700">The workshop is co-located with IEEE BigData 2026, which is scheduled for December 14–17, 2026. The TRUSTMORE workshop takes place on the afternoon of December 14, 2026.</p>
 <p class="mt-3 text-sm leading-7 text-slate-700">The timeline is designed to provide accepted authors with sufficient time to make travel and visa arrangements before the conference.</p>
 </div>
 
@@ -699,7 +737,7 @@
 <li>Interactive discussions between researchers and practitioners</li>
 <li>Hybrid participation, with both in-person and remote participation</li>
 </ul>
-<p class="mt-3 text-sm leading-7 text-slate-700">The workshop is expected to take place during the December 14–17, 2026 IEEE BigData conference period. The specific workshop date will be announced once confirmed.</p>
+<p class="mt-3 text-sm leading-7 text-slate-700">The workshop takes place on the afternoon of December 14, 2026, during the IEEE BigData 2026 conference (December 14–17, 2026).</p>
 <p class="mt-3 text-sm leading-7 text-slate-700">Accepted presentations and workshop materials may be made available online following the event.</p>
 </div>
 
